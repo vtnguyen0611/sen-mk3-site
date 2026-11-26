@@ -1,347 +1,285 @@
 <!doctype html>
 <html lang="vi">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>SEN Audio Labs — SEN mk3</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
-  <style>
-    :root{--accent:#f6c34a; --muted:#9aa4b2}
-    body{font-family:Inter,system-ui,Arial; margin:0; background:linear-gradient(180deg,#071021 0%, #081022 60%); color:#e6eef6; -webkit-font-smoothing:antialiased}
-    .container{max-width:900px; margin:0 auto; padding:28px}
-    header{display:flex; align-items:center; justify-content:space-between; gap:18px}
-    .brand{display:flex; align-items:center; gap:12px}
-    .logo{width:56px; height:56px; border-radius:12px; background:linear-gradient(135deg,var(--accent),#d98f1f); display:flex; align-items:center; justify-content:center; font-weight:800; color:#071021}
-    nav a{color:var(--muted); text-decoration:none; font-weight:600; margin-left:12px}
-    .cta{background:var(--accent); color:#071021; padding:10px 16px; border-radius:12px; font-weight:700; text-decoration:none}
-    .hero{margin-top:36px; display:flex; flex-direction:column; align-items:flex-start; gap:18px}
-    .hero h1{font-size: clamp(28px,4vw,44px); margin:0}
-    .hero p{color:var(--muted); margin:0 0 18px}
-    .product-card{background:rgba(255,255,255,0.03); border-radius:14px; padding:18px; box-shadow:0 6px 20px rgba(2,6,23,0.6)}
-    .product-images{display:flex; flex-direction:column; gap:14px; margin-bottom:16px}
-    .product-images img{
-  width:100%;
-  height:auto;
-  border-radius:10px;
-  aspect-ratio:1280/719;
-}
-    .specs{color:var(--muted); font-size:14px}
-    .price{margin-top:10px; font-weight:800; font-size:18px}
-    footer{margin-top:40px; color:var(--muted); font-size:14px; padding:18px 0; border-top:1px solid rgba(255,255,255,0.03)}
-    .lang-switch{display:flex; gap:8px; align-items:center; margin-left:12px}
-    .lang-switch button{background:transparent; border:1px solid rgba(255,255,255,0.1); color:var(--muted); padding:6px 10px; border-radius:10px; font-weight:700; cursor:pointer}
-    .lang-switch button.active{background:var(--accent); color:#071021; border-color:transparent}
-  
-.only-mobile{display:none;}
-.sep{display:inline;}
-@media (max-width:600px){
-  .only-mobile{display:block;}
-  .sep{display:none;}
-}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SEN mk3 – Ampli tích hợp DAC lái dòng điện | SEN Audio Labs</title>
+<meta name="description" content="SEN mk3: ampli tích hợp DAC công suất lớn, lái bằng dòng điện, nối tầng trực tiếp (DC-coupled). 30W/8ohm, USB 32-bit/384kHz, bảo hành 2 năm. Liên hệ báo giá.">
+<meta name="theme-color" content="#071021">
 
+<link rel="canonical" href="https://senaudiolabs.io.vn/">
+<link rel="alternate" hreflang="vi" href="https://senaudiolabs.io.vn/">
+<link rel="alternate" hreflang="en" href="https://senaudiolabs.io.vn/en/">
+<link rel="alternate" hreflang="x-default" href="https://senaudiolabs.io.vn/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 
-.footer-wrapper{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;}
-.footer-contact{display:flex;gap:12px;flex-wrap:wrap;}
-.footer-contact a{color:inherit;text-decoration:underline;}
-@media (max-width:600px){.footer-contact{flex-direction:column;align-items:flex-start;}}
+<!-- Open Graph -->
+<meta property="og:title" content="SEN mk3 – Ampli tích hợp DAC lái dòng điện">
+<meta property="og:description" content="Ampli tất cả trong một • Lái bằng dòng điện • Nối tầng trực tiếp. Âm thanh động, không gian rộng, nhiều chi tiết.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://senaudiolabs.io.vn/">
+<meta property="og:image" content="https://senaudiolabs.io.vn/assets/img/sen3_front.jpg">
+<meta property="og:site_name" content="SEN Audio Labs">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:locale:alternate" content="en_US">
 
-</style>
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SEN mk3 – Ampli tích hợp DAC lái dòng điện">
+<meta name="twitter:description" content="Ampli tất cả trong một • Lái bằng dòng điện • Nối tầng trực tiếp.">
+<meta name="twitter:image" content="https://senaudiolabs.io.vn/assets/img/sen3_front.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "SEN Audio Labs",
-  "url": "https://senaudiolabs.io.vn/",
-  "contactPoint": [
+  "@graph": [
     {
-      "@type": "ContactPoint",
-      "contactType": "customer support",
-      "email": "support@senaudiolabs.io.vn",
-      "telephone": "+84-937112525",
-      "areaServed": "VN",
-      "availableLanguage": [
-        "vi",
-        "en"
+      "@type": "Organization",
+      "@id": "https://senaudiolabs.io.vn/#org",
+      "name": "SEN Audio Labs",
+      "url": "https://senaudiolabs.io.vn/",
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "support@senaudiolabs.io.vn",
+          "telephone": "+84-937112525",
+          "areaServed": "VN",
+          "availableLanguage": ["vi", "en"]
+        }
       ]
+    },
+    {
+      "@type": "Product",
+      "name": "SEN mk3",
+      "description": "Ampli tích hợp DAC công suất lớn, lái bằng dòng điện, nối tầng trực tiếp. 30W/8ohm, 60W/4ohm mỗi kênh. Ngõ vào SPDIF và USB, bảo hành 2 năm.",
+      "url": "https://senaudiolabs.io.vn/",
+      "image": [
+        "https://senaudiolabs.io.vn/assets/img/sen3_front.jpg",
+        "https://senaudiolabs.io.vn/assets/img/sen3_back.jpg"
+      ],
+      "brand": { "@type": "Brand", "name": "SEN Audio Labs" }
     }
   ]
 }
 </script>
 
-  <link rel="canonical" href="https://senaudiolabs.io.vn/">
-  <meta name="description" content="SEN mk3 — Integrated amplifier (current‑mode, DC‑coupled). Âm thanh động, sân khấu rộng, giàu chi tiết, phù hợp nhiều thể loại.">
-  <meta name="keywords" content="SEN mk3, amplifier, integrated amplifier, current-drive, current-mode, DC-coupled, Class-AB hybrid, hi-fi, hi-end">
+<style>
+:root{--accent:#f6c34a;--muted:#9aa4b2;--bg:#071021;--text:#e6eef6;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:16px}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;margin:0;background:#071021 linear-gradient(180deg,#071021 0%,#081022 60%);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+.container{max-width:900px;margin:0 auto;padding:28px 20px}
+.muted{color:var(--muted)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 
-  <!-- Open Graph -->
-  <meta property="og:title" content="SEN mk3 — Integrated Amplifier">
-  <meta property="og:description" content="All-in-one • Current-mode • DC-coupled. Dynamic, wide soundstage, detailed.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://senaudiolabs.io.vn/">
-  <meta property="og:image" content="https://senaudiolabs.io.vn/assets/img/sen3_front.jpg">
-  <meta property="og:site_name" content="SEN Audio Labs">
+header{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#d98f1f);display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--bg)}
+.brand-name{font-weight:800}
+.brand-tagline{font-size:13px;color:var(--muted)}
 
-  <!-- Twitter -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="SEN mk3 — Integrated Amplifier">
-  <meta name="twitter:description" content="All-in-one • Current-mode • DC-coupled. Dynamic & detailed.">
-  <meta name="twitter:image" content="https://senaudiolabs.io.vn/assets/img/sen3_front.jpg">
+.lang-switch{display:flex;gap:8px}
+.lang-switch a{border:1px solid rgba(255,255,255,.18);color:var(--muted);padding:6px 12px;border-radius:10px;font-weight:700;font-size:14px;text-decoration:none}
+.lang-switch a[aria-current="page"]{background:var(--accent);color:var(--bg);border-color:transparent}
 
+.hero{margin-top:36px;display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.hero h1{font-size:clamp(28px,4vw,44px);line-height:1.15;margin:0}
+.hero p{color:var(--muted);margin:0}
+.cta{display:inline-block;background:var(--accent);color:var(--bg);padding:11px 18px;border-radius:12px;font-weight:700;text-decoration:none}
+
+.product-card{margin-top:34px;background:rgba(255,255,255,.03);border-radius:14px;padding:18px;box-shadow:0 6px 20px rgba(2,6,23,.6)}
+.product-images{display:flex;flex-direction:column;gap:14px;margin-bottom:16px}
+.product-images img{display:block;width:100%;height:auto;border-radius:10px;aspect-ratio:1280/719}
+.price{margin:0;font-weight:800;font-size:18px}
+.price a{color:var(--accent)}
+h2{font-size:22px;line-height:1.3;margin:0 0 8px}
+.section-block{margin-top:28px}
+.section-block p{max-width:70ch}
+.spec-list{margin:0;padding:0;list-style:none}
+.spec-list li{padding:9px 0;border-top:1px solid rgba(255,255,255,.06);color:var(--muted)}
+.spec-list li:first-child{border-top:0}
+
+#contact{margin-top:40px}
+.form{display:grid;gap:14px;grid-template-columns:1fr 1fr;margin-top:14px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1/-1}
+.field label{font-size:14px;font-weight:600;color:var(--muted)}
+.field input,.field textarea{font:inherit;color:inherit;padding:11px 12px;border-radius:8px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04)}
+.field textarea{min-height:110px;resize:vertical}
+.submit{grid-column:1/-1;padding:13px;border-radius:10px;border:0;background:var(--accent);color:var(--bg);font:inherit;font-weight:800;cursor:pointer}
+.submit[disabled]{opacity:.6;cursor:wait}
+.form-note{grid-column:1/-1;margin:0;font-size:13px;color:var(--muted)}
+.form-status{margin-top:12px;font-weight:700;color:var(--accent)}
+.form-status.error{color:#ff8a80}
+[hidden]{display:none!important}
+
+footer{margin-top:40px;color:var(--muted);font-size:14px;padding:18px 0;border-top:1px solid rgba(255,255,255,.06)}
+.footer-wrapper{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.footer-contact{display:flex;gap:16px;flex-wrap:wrap}
+.footer-contact a{color:inherit;text-decoration:underline}
+
+@media (max-width:600px){
+  .form{grid-template-columns:1fr}
+  .footer-contact{flex-direction:column;align-items:flex-start;gap:6px}
+}
+</style>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <div class="brand">
-        <div class="logo">SEN</div>
-        <div>
-          <div style="font-weight:800" data-i18n="brand_name">SEN Audio Labs</div>
-          <div class="muted" style="font-size:13px" data-i18n="brand_tagline">Engineered for sound</div>
-        </div>
-      </div>
-      <nav>
-        
-       
-        <div class="lang-switch" aria-label="Language switcher">
-          <button id="btn-vi" data-lang="vi" class="active">VI</button>
-          <button id="btn-en" data-lang="en">EN</button>
-        </div>
-      </nav>
-    </header>
+<div class="container">
 
-    <section class="hero">
-      <h1 data-i18n="hero_title">SEN mk3</h1>
-      <p data-i18n="hero_sub">Ampli tất cả trong một • Lái bằng dòng điện • Nối tầng trực tiếp</p>
-      <a class="cta" href="#contact" data-i18n="hero_cta">Đặt hàng</a>
-    </section>
+<header>
+  <div class="brand">
+    <div class="logo" aria-hidden="true">SEN</div>
+    <div>
+      <div class="brand-name">SEN Audio Labs</div>
+      <div class="brand-tagline">Tối ưu cho âm thanh</div>
+    </div>
+  </div>
+  <nav class="lang-switch" aria-label="Chọn ngôn ngữ">
+    <a href="/" hreflang="vi" lang="vi" aria-current="page">VI</a>
+    <a href="/en/" hreflang="en" lang="en">EN</a>
+  </nav>
+</header>
 
-    <section id="product" style="margin-top:34px">
-      <article class="product-card">
-        
-        
-<div class="product-images">
-  <picture>
-    <source srcset="./assets/img/sen3_front.webp" type="image/webp">
-    <img src="./assets/img/sen3_front.jpg" alt="SEN mk3 integrated amplifier — front view" loading="eager">
-  </picture>
-  <picture>
-    <source srcset="./assets/img/sen3_back.webp" type="image/webp">
-    <img src="./assets/img/sen3_back.jpg" alt="SEN mk3 integrated amplifier — back view" loading="lazy">
-  </picture>
-</div>
+<main>
+<section class="hero">
+  <h1>SEN mk3</h1>
+  <p>Ampli tất cả trong một • Lái bằng dòng điện • Nối tầng trực tiếp</p>
+  <a class="cta" href="#contact">Liên hệ đặt hàng</a>
+</section>
 
-<div>
-          <div style="font-weight:800; font-size:20px" data-i18n="prod_title">SEN mk3</div>
-          <div class="specs" data-i18n="prod_specs">Ampli tất cả trong một • Lái bằng dòng điện • Nối tầng trực tiếp</div>
-          <div class="price" data-i18n="prod_price">$1,199</div>
-        </div>
-        <div style="margin-top:20px">
-          <h3 data-i18n="intro_title">Giới thiệu</h3>
-          <p data-i18n="intro_p1">SEN3 chỉ gồm hai tầng mạch chính: DAC và khuếch đại công suất... Đây chính là điểm độc đáo và khác biệt của SEN3.</p>
-          <p data-i18n="intro_p2">Với thiết kế này, SEN3 mang đến âm thanh có độ động tuyệt vời... phù hợp để thưởng thức nhiều thể loại nhạc khác nhau.</p>
-        </div>
-        <div style="margin-top:20px">
-          <h3 data-i18n="specs_title">Thông số kỹ thuật</h3>
-          <ul class="muted">
-            <li data-i18n="spec1">Công suất: 30W/8ohm, 60W/4ohm.</li>
-            <li data-i18n="spec2">Đáp ứng tần số: DC - 50kHz (-3dB).</li>
-            <li data-i18n="spec3">Méo hài (THD+N): < 1%.</li>
-            <li data-i18n="spec4">Tỉ số tín hiệu / tạp âm (SNR): >70dB (non-weighted).</li>
-            <li data-i18n="spec5">Damping factor: min 30 (tại 8ohm, 1kHz).</li>
-            <li data-i18n="spec6">Điện áp nguồn: 220VAC (110VAC chọn bên trong máy).</li>
-            <li data-i18n="spec7">Công suất tiêu thụ: max 140W (tại 8ohm), 4W khi chờ (standby)...</li>
-            <li data-i18n="spec8">Có bảo vệ quá dòng, bảo vệ chống điện áp DC ra loa.</li>
-            <li data-i18n="spec9">Kích thước: 430x370x130mm.</li>
-            <li data-i18n="spec10">Trọng lượng: 12kg.</li>
-            <li data-i18n="spec11">Ngõ vào: SPDIF... USB...</li>
-            <li data-i18n="spec12">Kèm điều khiển từ xa.</li>
-			<li data-i18n="spec13">Thời gian bảo hành: 2 năm</li>
-          </ul>
-        </div>
-      </article>
-    </section>
+<article class="product-card">
+  <div class="product-images">
+    <picture>
+      <source srcset="./assets/img/sen3_front.webp" type="image/webp">
+      <img src="./assets/img/sen3_front.jpg" width="1280" height="719" alt="Ampli tích hợp SEN mk3 – mặt trước" loading="eager" fetchpriority="high">
+    </picture>
+    <picture>
+      <source srcset="./assets/img/sen3_back.webp" type="image/webp">
+      <img src="./assets/img/sen3_back.jpg" width="1280" height="719" alt="Ampli tích hợp SEN mk3 – mặt sau" loading="lazy" decoding="async">
+    </picture>
+  </div>
 
-    <section id="contact" style="margin-top:34px">
-      <h2 data-i18n="contact_title">Liên hệ / Đặt hàng</h2>
-      <p class="muted" data-i18n="contact_desc">Bạn cần tư vấn sản phẩm hoặc nhận báo giá? Điền form bên dưới.</p>
-      
-<form id="contact-form" action="https://formspree.io/f/xandrvbg" method="POST" style="display:grid; gap:10px; grid-template-columns:1fr 1fr;">
-  <input name="name" data-i18n-placeholder="ph_name" placeholder="Họ và tên" required style="padding:10px;border-radius:8px;border:0;background:rgba(255,255,255,0.02);color:inherit" />
-  <input name="phone" data-i18n-placeholder="ph_phone" placeholder="Số điện thoại" required style="padding:10px;border-radius:8px;border:0;background:rgba(255,255,255,0.02);color:inherit" />
-  <input name="email" data-i18n-placeholder="ph_email" placeholder="Email" type="email" required style="padding:10px;border-radius:8px;border:0;background:rgba(255,255,255,0.02);color:inherit" />
-  <textarea name="message" data-i18n-placeholder="ph_note" placeholder="Ghi chú (tùy chọn)" style="grid-column:1 / -1; padding:10px;border-radius:8px;border:0;background:rgba(255,255,255,0.02);color:inherit"></textarea>
-  <input type="text" name="_honey" style="display:none">
-  <input type="hidden" name="_subject" value="New inquiry from senaudiolabs.io.vn">
-  <input type="hidden" name="_gotcha" value="">
-  <button type="submit" style="grid-column:1 / -1;padding:12px;border-radius:10px;border:0;background:var(--accent);color:#071021;font-weight:800" data-i18n="btn_send">Gửi yêu cầu</button>
-</form>
-<div id="form-response" data-i18n="form_success" style="display:none;margin-top:12px;color:var(--accent);font-weight:700">Cảm ơn bạn! Chúng tôi đã nhận được yêu cầu.</div>
+  <p class="price">Giá: <a href="#contact">liên hệ trực tiếp</a></p>
 
-    </section>
+  <div class="section-block">
+    <h2>Giới thiệu</h2>
+    <p>SEN mk3 chỉ gồm hai tầng mạch chính: DAC và khuếch đại công suất. Đặc biệt, mạch khuếch đại công suất không chỉ đảm nhận vai trò khuếch đại cho loa mà còn là mạch chuyển đổi dòng điện thành điện áp (I/V converter) cho DAC. Nên có thể coi SEN mk3 là thiết bị DAC công suất lớn (high power Digital-Analog Converter). Đây chính là điểm độc đáo và khác biệt của SEN mk3.</p>
+    <p>Với thiết kế này, SEN mk3 mang đến âm thanh có độ động tuyệt vời, không gian âm thanh rộng mở và sâu. Âm thanh trở nên dày và chi tiết, tái tạo trung thực các dãy tần số, từ đó phù hợp để thưởng thức nhiều thể loại nhạc khác nhau, từ Pre75 đến Jazz hay Rock.</p>
+  </div>
 
-    
+  <div class="section-block">
+    <h2>Thông số kỹ thuật</h2>
+    <ul class="spec-list">
+      <li>Công suất: 30W/8ohm, 60W/4ohm (một kênh).</li>
+      <li>Đáp ứng tần số: DC - 50kHz (-3dB).</li>
+      <li>Méo hài (THD+N): &lt; 1%.</li>
+      <li>Tỉ số tín hiệu / tạp âm (SNR): &gt; 70dB (non-weighted).</li>
+      <li>Damping factor: min 30 (tại 8ohm, 1kHz).</li>
+      <li>Điện áp nguồn: 220VAC (110VAC chọn bên trong máy).</li>
+      <li>Công suất tiêu thụ: max 140W (tại 8ohm), 4W khi chờ (standby). Tự động chuyển vào trạng thái chờ sau 20 phút không có tín hiệu âm thanh.</li>
+      <li>Có bảo vệ quá dòng, bảo vệ chống điện áp DC ra loa.</li>
+      <li>Kích thước: 430x370x130mm.</li>
+      <li>Trọng lượng: 12kg.</li>
+      <li>Ngõ vào: SPDIF: 75ohm, max 24 bits/192kHz; USB: type B, max 32 bit/384kHz. Chuyển đổi DSD sang PCM bằng phần cứng.</li>
+      <li>Kèm điều khiển từ xa.</li>
+      <li>Thời gian bảo hành: 2 năm.</li>
+    </ul>
+  </div>
+</article>
+
+<section id="contact">
+  <h2>Liên hệ / Đặt hàng</h2>
+  <p class="muted">Bạn cần tư vấn sản phẩm hoặc nhận báo giá? Điền form bên dưới hoặc gọi hotline.</p>
+
+  <form id="contact-form" class="form" action="https://formspree.io/f/xandrvbg" method="POST"
+        data-msg-sending="Đang gửi..."
+        data-msg-success="Cảm ơn bạn! Chúng tôi đã nhận được yêu cầu."
+        data-msg-error="Chưa gửi được yêu cầu. Vui lòng thử lại hoặc gọi hotline +84 937 112 525."
+        data-msg-network="Không kết nối được. Vui lòng kiểm tra mạng rồi thử lại.">
+    <div class="field">
+      <label for="f-name">Họ và tên</label>
+      <input id="f-name" name="name" type="text" autocomplete="name" required>
+    </div>
+    <div class="field">
+      <label for="f-phone">Số điện thoại</label>
+      <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required>
+    </div>
+    <div class="field full">
+      <label for="f-email">Email</label>
+      <input id="f-email" name="email" type="email" autocomplete="email" required>
+    </div>
+    <div class="field full">
+      <label for="f-message">Ghi chú (tùy chọn)</label>
+      <textarea id="f-message" name="message"></textarea>
+    </div>
+    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
+    <input type="hidden" name="_subject" value="Yêu cầu mới từ senaudiolabs.io.vn (VI)">
+    <button type="submit" class="submit">Gửi yêu cầu</button>
+    <p class="form-note">Thông tin bạn gửi chỉ được dùng để liên hệ tư vấn và báo giá.</p>
+  </form>
+  <p id="form-status" class="form-status" role="status" aria-live="polite" hidden></p>
+</section>
+</main>
+
 <footer>
   <div class="footer-wrapper">
-    <div data-i18n="footer_left">© SEN Audio Labs • Thiết kế dành cho âm thanh</div>
+    <div>© SEN Audio Labs • Tối ưu cho âm thanh</div>
     <div class="footer-contact">
-      <div>
-        <span data-i18n="footer_email_label">Email</span>:
-        <a id="email-link" href="mailto:support@senaudiolabs.io.vn">support@senaudiolabs.io.vn</a>
-      </div>
-      <div>
-        <span data-i18n="footer_hotline_label">Hotline</span>:
-        <a href="tel:+84937112525">+84 937112525</a>
-      </div>
+      <div>Email: <a href="mailto:support@senaudiolabs.io.vn">support@senaudiolabs.io.vn</a></div>
+      <div>Hotline: <a href="tel:+84937112525">+84 937 112 525</a></div>
     </div>
   </div>
 </footer>
 
-  </div>
-
-  <script>
-    const I18N = {
-      vi: {
-        brand_name: 'SEN Audio Labs',
-        brand_tagline: 'Tối ưu cho âm thanh',
-        
-
-        hero_title: 'SEN mk3',
-        hero_sub: 'Ampli tất cả trong một • Lái bằng dòng điện • Nối tầng trực tiếp',
-        hero_cta: 'Đặt hàng',
-        prod_title: 'SEN mk3',
-        prod_specs: 'Ampli tất cả trong một • Lái bằng dòng điện • Nối tầng trực tiếp',
-        prod_price: 'Giá: $',
-        intro_title: 'Giới thiệu',
-        intro_p1: 'SEN3 chỉ gồm hai tầng mạch chính: DAC và khuếch đại công suất. Đặc biệt, mạch khuếch đại công suất không chỉ đảm nhận vai trò khuếch đại cho loa mà còn là mạch chuyển đổi dòng điện thành điện áp (I/V converter) cho DAC. Nên có thể coi SEN3 là thiết bị DAC công suất lớn (high power Digital-Analog Converter). Đây chính là điểm độc đáo và khác biệt của SEN3.',
-        intro_p2: 'Với thiết kế này, SEN3 mang đến âm thanh có độ động tuyệt vời, không gian âm thanh rộng mở và sâu. Âm thanh trở nên dày và chi tiết, tái tạo trung thực các dãy tần số, từ đó phù hợp để thưởng thức nhiều thể loại nhạc khác nhau, từ Pre75 đến Jazz hay Rock.',
-        specs_title: 'Thông số kỹ thuật',
-        spec1: 'Công suất: 30W/8ohm, 60W/4ohm (một kênh).',
-        spec2: 'Đáp ứng tần số: DC - 50kHz (-3dB).',
-        spec3: 'Méo hài (THD+N): < 1%.',
-        spec4: 'Tỉ số tín hiệu / tạp âm (SNR): >70dB (non-weighted).',
-        spec5: 'Damping factor: min 30 (tại 8ohm, 1kHz).',
-        spec6: 'Điện áp nguồn: 220VAC (110VAC chọn bên trong máy).',
-        spec7: 'Công suất tiêu thụ: max 140W (tại 8ohm), 4W khi chờ (standby). Tự động chuyển vào trạng thái chờ sau 20 phút không có tín hiệu âm thanh.',
-        spec8: 'Có bảo vệ quá dòng, bảo vệ chống điện áp DC ra loa.',
-        spec9: 'Kích thước: 430x370x130mm.',
-        spec10: 'Trọng lượng: 12kg.',
-        spec11: 'Ngõ vào: SPDIF: 75ohm, max 24 bits/192kHz; USB: type B, max 32 bit/384kHz. Chuyển đổi DSD sang PCM bằng phần cứng.',
-        spec12: 'Kèm điều khiển từ xa.',
-		spec13: 'Thời gian bảo hành: 2 năm.',
-        contact_title: 'Liên hệ / Đặt hàng',
-        contact_desc: 'Bạn cần tư vấn sản phẩm hoặc nhận báo giá? Điền form bên dưới.',
-        ph_name: 'Họ và tên',
-        ph_phone: 'Số điện thoại',
-        ph_email: 'Email',
-        ph_note: 'Ghi chú (tùy chọn)',
-        btn_send: 'Gửi yêu cầu',
-        footer_left: '© SEN Audio Labs • Tối ưu cho âm thanh',
-        footer_email_label: 'Email',
-        footer_hotline_label: 'Hotline',
-        form_success: 'Cảm ơn bạn! Chúng tôi đã nhận được yêu cầu.',
-
-},
-      en: {
-        brand_name: 'SEN Audio Labs',
-        brand_tagline: 'Engineered for sound',
-        
-      
-        hero_title: 'SEN mk3',
-        hero_sub: 'All-in-one • Current-mode • DC-coupled Amplifier',
-        hero_cta: 'Order',
-        prod_title: 'SEN mk3',
-        prod_specs: 'All-in-one • Current-mode • DC-coupled Amplifier',
-        prod_price: 'Price: $',
-        intro_title: 'Introduction',
-        intro_p1: 'SEN3 has only two main circuit stages: DAC and power amplifier. Notably, the power amplifier stage not only drives the speakers but also serves as the current‑to‑voltage (I/V) converter for the DAC — effectively making SEN3 a high‑power Digital‑to‑Analog Converter. This is the unique and distinctive feature of SEN3.',
-        intro_p2: 'With this design, SEN3 delivers excellent dynamics, a wide and deep soundstage, and a rich yet detailed presentation across the spectrum — suitable for many genres, from Pre75 to Jazz or Rock.',
-        specs_title: 'Technical Specifications',
-        spec1: 'Output Power: 30W/8Ω, 60W/4Ω (per channel).',
-        spec2: 'Frequency response: DC – 50kHz (‑3dB).',
-        spec3: 'THD+N: < 1%.',
-        spec4: 'SNR: >70dB (non‑weighted).',
-        spec5: 'Damping factor: min 30 (at 8Ω, 1kHz).',
-        spec6: 'Mains: 220VAC (110VAC selectable inside).',
-        spec7: 'Power consumption: max 140W (at 8Ω), 4W standby. Auto‑standby after 20 minutes with no audio signal.',
-        spec8: 'Over‑current and DC‑output speaker protection.',
-        spec9: 'Dimensions: 430 × 370 × 130 mm.',
-        spec10: 'Weight: 12 kg.',
-        spec11: 'Inputs: SPDIF 75Ω, up to 24‑bit/192kHz; USB type‑B, up to 32‑bit/384kHz. Hardware DSD‑to‑PCM conversion.',
-        spec12: 'Includes remote control.',
-		spec13: 'Warranty period: 2 year.',
-        contact_title: 'Contact / Order',
-        contact_desc: 'Need product advice or a quote? Fill in the form below.',
-        ph_name: 'Full name',
-        ph_phone: 'Phone number',
-        ph_email: 'Email',
-        ph_note: 'Notes (optional)',
-        btn_send: 'Send request',
-        footer_left: '© SEN Audio Labs • Engineered for sound',
-        footer_email_label: 'Email',
-        footer_hotline_label: 'Hotline',
-        form_success: 'Thank you! We have received your request.',
-}
-    };
-
-    function applyI18n(lang){
-      document.documentElement.lang = lang;
-      document.querySelectorAll('[data-i18n]').forEach(el=>{
-        const key = el.dataset.i18n; if(I18N[lang][key]) el.textContent = I18N[lang][key];
-      });
-      document.querySelectorAll('[data-i18n-placeholder]').forEach(el=>{
-        const key = el.dataset.i18nPlaceholder; if(I18N[lang][key]) el.placeholder = I18N[lang][key];
-      });
-      document.querySelectorAll('.lang-switch button').forEach(btn=>{
-        btn.classList.toggle('active', btn.dataset.lang === lang);
-      });
-    }
-
-    function setLang(lang){
-      localStorage.setItem('lang', lang);
-      applyI18n(lang);
-    }
-
-    const saved = localStorage.getItem('lang');
-    const initialLang = saved || ((navigator.language || 'vi').startsWith('vi') ? 'vi' : 'en');
-    applyI18n(initialLang);
-
-    document.getElementById('btn-vi').addEventListener('click', ()=> setLang('vi'));
-    document.getElementById('btn-en').addEventListener('click', ()=> setLang('en'));
-  </script>
+</div>
 
 <script>
 (function(){
-  const form = document.getElementById("contact-form");
-  if (!form) return;
-  form.addEventListener("submit", async function(e){
+  var form = document.getElementById("contact-form");
+  var status = document.getElementById("form-status");
+  if (!form || !status) return;
+  var btn = form.querySelector('button[type="submit"]');
+  var label = btn.textContent;
+
+  function show(text, isError){
+    status.textContent = text;
+    status.className = "form-status" + (isError ? " error" : "");
+    status.setAttribute("role", isError ? "alert" : "status");
+    status.hidden = false;
+  }
+
+  form.addEventListener("submit", function(e){
     e.preventDefault();
-    const data = new FormData(form);
-    try{
-      const r = await fetch(form.action, { method: "POST", body: data, headers: { "Accept": "application/json" } });
+    btn.disabled = true;
+    btn.textContent = form.dataset.msgSending;
+    status.hidden = true;
+
+    fetch(form.action, {
+      method: "POST",
+      body: new FormData(form),
+      headers: { "Accept": "application/json" }
+    }).then(function(r){
       if (r.ok){
-        form.style.display = "none";
-        var msg = document.getElementById("form-response");
-        if (msg) msg.style.display = "block";
+        form.hidden = true;
+        show(form.dataset.msgSuccess, false);
       } else {
-        alert("Có lỗi xảy ra, vui lòng thử lại.");
+        show(form.dataset.msgError, true);
       }
-    }catch(err){
-      alert("Không thể gửi yêu cầu. Vui lòng kiểm tra kết nối.");
-    }
+    }).catch(function(){
+      show(form.dataset.msgNetwork, true);
+    }).then(function(){
+      btn.disabled = false;
+      btn.textContent = label;
+    });
   });
 })();
 </script>
-
-
-<script>
-(function(){
-  var slot = document.getElementById("email-link");
-  if(!slot) return;
-  var u = "support", h = "senaudiolabs.io.vn";
-  slot.href = "mailto:" + u + "@" + h;
-  slot.textContent = u + "@" + h;
-})();
-</script>
-
 </body>
 </html>
